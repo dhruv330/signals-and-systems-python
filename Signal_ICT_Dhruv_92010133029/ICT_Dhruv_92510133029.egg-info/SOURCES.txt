@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+setup.py
+ICT_Dhruv_92510133029.egg-info/PKG-INFO
+ICT_Dhruv_92510133029.egg-info/SOURCES.txt
+ICT_Dhruv_92510133029.egg-info/dependency_links.txt
+ICT_Dhruv_92510133029.egg-info/requires.txt
+ICT_Dhruv_92510133029.egg-info/top_level.txt
